@@ -1,0 +1,13 @@
+level_pct,series,equivalent_inertia_s
+20,Dynamic compensation,4.0150
+20,Reference Heq,3.9212
+20,Uncompensated,4.6178
+40,Dynamic compensation,3.0550
+40,Reference Heq,2.9409
+40,Uncompensated,3.5000
+60,Dynamic compensation,1.8650
+60,Reference Heq,1.9606
+60,Uncompensated,2.6000
+80,Dynamic compensation,1.0620
+80,Reference Heq,0.9803
+80,Uncompensated,1.1500
